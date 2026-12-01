@@ -20,7 +20,7 @@ int set_proc_priority(pid_t pid, int priority);
 ## Requisitos
 
 - VirtualBox com uma VM MINIX 3.3.0 i386 (ISO `minix_R3.3.0-588a35b.iso`), disco de 16 GB e 2048 MB de RAM
-- Fontes `minix-src-3.3.0.tar.gz`
+- Fontes `minix-src-3.3.0.tar.gz` na [Wiki do MINIX 3](https://wiki.minix3.org/doku.php?id=www%3Adownload%3Astart), versão 3.3.0
 - Pacote `set_proc_priority.tar` (arquivos alterados, `apply.sh`, `build.sh` e `user/test_set_proc_priority.c`)
 
 
