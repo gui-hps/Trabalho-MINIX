@@ -16,4 +16,12 @@ int set_proc_priority(pid_t pid, int priority);
 | Sucesso | retorna `0` (confirmar com `getpriority`) |
 | Falha | retorna `-1` e preenche `errno` (`EINVAL`, `ESRCH`, `EPERM`, `EACCES`) |
 
+
+## Requisitos
+
+- VirtualBox com uma VM MINIX 3.3.0 i386 (ISO `minix_R3.3.0-588a35b.iso`), disco de 16 GB e 2048 MB de RAM
+- Fontes `minix-src-3.3.0.tar.gz`
+- Pacote `set_proc_priority.tar` (arquivos alterados, `apply.sh`, `build.sh` e `user/test_set_proc_priority.c`)
+
+
 Link do Youtube: [Link](https://youtu.be/yDOnKEwnZ1c)
