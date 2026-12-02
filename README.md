@@ -1,4 +1,4 @@
-# Trabalho - MINIX
+# Trabalho - MINIX 3
 Atividade prática III Unidade de Sistemas Operacionais:
 Implementação da chamada de sistema set_proc_priority(pid, priority).
 
@@ -21,8 +21,9 @@ int set_proc_priority(pid_t pid, int priority);
 ## Requisitos
 
 - VirtualBox com uma VM MINIX 3.3.0 i386 (ISO `minix_R3.3.0-588a35b.iso`), disco de 16 GB e 2048 MB de RAM
-- Código `minix-src-3.3.0.tar.gz`
+- Código `minix-src-3.3.0.tar.gz` na [Wiki do MINIX 3](https://wiki.minix3.org/doku.php?id=www%3Adownload%3Astart), versão 3.3.0
 - Pacote `set_proc_priority.tar` (arquivos alterados, `apply.sh`, `build.sh` e `user/test_set_proc_priority.c`)
+- Configurar pasta compartilhada do Windows com nome `prioridade`
 
 ## Passo a passo de execução
 
@@ -39,6 +40,8 @@ tar xzf /mnt/minix-src-3.3.0.tar.gz
 ```
 
 ### 2. Compilação do sistema original
+
+Compile e reinicie o sistema ***antes*** de aplicar a syscall para separar as falhas causadas pelas mudanças de ambiente.
 
 ### 3. Extrair o pacote e aplicar as alterações
 
